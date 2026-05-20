@@ -1,0 +1,344 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f5f5;
+}
+
+/* HEADER */
+
+.header{
+    width:100%;
+    height:70px;
+    background:black;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 40px;
+
+    border-top:2px solid #ffcc00;
+}
+
+.nav-left{
+    display:flex;
+    gap:25px;
+    align-items: center;
+}
+
+.nav-left a{
+    text-decoration:none;
+    color:#ffcc00;
+    font-size:14px;
+    transition:.3s;
+}
+
+.nav-left a:hover{
+    opacity:.7;
+}
+
+.logo{
+    color:white;
+    font-family:'Princess Sofia', cursive;
+    font-size:42px;
+}
+
+.logo span{
+    color:#ffcc00;
+    font-family:'Princess Sofia', cursive;
+}
+
+.nav-right img{
+    position: absolute;
+    width: 2%;
+    justify-content: space-between;
+}
+
+.nav-right{
+    display:flex;
+    gap: 30px;
+    color:#ffcc00;
+    align-items:center;
+    font-size:14px;
+}
+
+.nav-icon{
+  color:#ffcc00;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.nav-icon:hover{
+  opacity:.7;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb{
+    width:100%;
+    padding:18px 60px;
+
+    display:flex;
+    gap:10px;
+
+    font-size:14px;
+}
+
+.breadcrumb a{
+    text-decoration:none;
+    color:#999;
+}
+
+.breadcrumb p{
+    color:#ffb700;
+}
+
+/* TITLE */
+
+.artist-banner{
+    width:100%;
+    padding:20px 60px 50px;
+
+    border-bottom:1px solid #ddd;
+}
+
+.artist-banner h1{
+    font-size:90px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+.artist-banner p{
+    color:#888;
+    font-size:22px;
+}
+
+/* MAIN */
+
+.container{
+    width:100%;
+    display:flex;
+    gap:50px;
+
+    padding:40px 60px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:240px;
+}
+
+.filter-group{
+    margin-bottom:50px;
+}
+
+.filter-group h3{
+    margin-bottom:25px;
+    font-size:18px;
+}
+
+.filter-group label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    margin-bottom:15px;
+
+    color:#777;
+    font-size:15px;
+}
+
+.checked{
+    color:#ffcc00 !important;
+    font-weight:600;
+}
+
+/* PRODUCTS */
+
+.products{
+    flex:1;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:35px;
+}
+
+/* CARD */
+
+.product-card{
+    background:white;
+    border:1px solid #e5e5e5;
+    border-radius:10px;
+
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.product-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:18px;
+}
+
+.product-info h4{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.product-info p{
+    color:#777;
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.product-info span{
+    display:block;
+    color:#999;
+    font-size:13px;
+    margin-bottom:12px;
+}
+
+.product-info small{
+    display:block;
+    margin-bottom:12px;
+    color:#666;
+}
+
+.product-info strong{
+    color:#ffb700;
+    font-size:20px;
+}
+
+/* PAGINATION */
+
+.pagination{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 60px;
+}
+
+.pagination button{
+    width:100px;
+    height:40px;
+
+    border:none;
+    border-radius:6px;
+
+    background:#ffcc00;
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+.pages{
+    display:flex;
+    gap:10px;
+}
+
+.pages span{
+    width:36px;
+    height:36px;
+
+    border:1px solid #ddd;
+    border-radius:6px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:white;
+}
+
+.active-page{
+    background:#ffcc00 !important;
+    border:none !important;
+}
+
+/* FOOTER */
+
+.footer{
+    width:100%;
+    padding:25px;
+
+    background:black;
+    color:#ffcc00;
+
+    text-align:center;
+    font-size:13px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .artist-banner h1{
+        font-size:60px;
+    }
+}
+
+@media(max-width:700px){
+
+    .header{
+        flex-direction:column;
+        height:auto;
+        gap:15px;
+        padding:20px;
+    }
+
+    .nav-left{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .artist-banner{
+        padding:30px;
+    }
+
+    .artist-banner h1{
+        font-size:42px;
+    }
+
+    .artist-banner p{
+        font-size:18px;
+    }
+
+    .container{
+        padding:30px;
+    }
+
+    .pagination{
+        flex-direction:column;
+        gap:20px;
+    }
+}
