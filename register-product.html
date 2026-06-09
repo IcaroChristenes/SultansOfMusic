@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rumours | Sultans of Music</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Princess+Sofia&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="register-product.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <nav class="nav-left">
+      <a href="#">Artistas</a>
+      <a href="#">CD/DVD</a>
+      <a href="#">Fita Cassete/VHS</a>
+      <a href="#" class="active">Vinil</a>
+    </nav>
+
+    <div class="logo">
+      Sultans of <span>Music</span>
+    </div>
+
+    <div class="nav-right">
+      <img src="https://imgs.search.brave.com/qiTHzr-P9P3zKDXfV3E6IdF1Zy8DqacTnh0b-2RP2RA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8wLzA1L0Zs/YWdfb2ZfQnJhemls/LnN2Zy81MTJweC1G/bGFnX29mX0JyYXpp/bC5zdmcucG5n" >
+      <span>BRA</span>
+      <a href="search.html" class="nav-icon" aria-label="Pesquisar">
+      <i class="glyphicon glyphicon-search"></i>
+      </a>
+
+      <a href="login.html" class="nav-icon" aria-label="Usuário">
+      <i class="glyphicon glyphicon-user"></i>
+      </a>
+
+      <a href="cart.html" class="nav-icon" aria-label="Carrinho">
+      <i class="glyphicon glyphicon-shopping-cart"></i>
+      </a>   
+    </div>
+
+  </header>
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+    <a href="index.html">Catálogo</a>
+    <span>/</span>
+    <p>Novo Registro</p>
+</div>
+
+<!-- CONTEÚDO -->
+
+<section class="product-page">
+
+    <!-- GALERIA -->
+
+    <div class="gallery">
+
+        <div class="main-image upload-area"
+     onclick="document.getElementById('mainUpload').click()">
+
+    <img id="previewMain" src="" alt="">
+
+    <i class="ph ph-image-square" id="mainIcon"></i>
+    <i class="ph ph-plus-circle plus-icon" id="plusIcon"></i>
+
+    <input
+        type="file"
+        id="mainUpload"
+        accept="image/*"
+        hidden
+        onchange="previewImage(event)">
+</div>
+
+        <div class="thumbs">
+
+            <div class="thumb active-thumb"
+     onclick="document.getElementById('thumb1').click()">
+
+    <img id="thumbPreview1" src="" alt="">
+
+    <i class="ph ph-image-square" id="thumbIcon1"></i>
+
+    <input
+        type="file"
+        id="thumb1"
+        accept="image/*"
+        hidden
+        onchange="previewThumb(event,1)">
+</div>
+
+            <div class="thumb"
+     onclick="document.getElementById('thumb2').click()">
+
+    <img id="thumbPreview2" src="" alt="">
+
+    <i class="ph ph-image-square" id="thumbIcon2"></i>
+
+    <input
+        type="file"
+        id="thumb2"
+        accept="image/*"
+        hidden
+        onchange="previewThumb(event,2)">
+</div>
+
+            <div class="thumb"
+     onclick="document.getElementById('thumb3').click()">
+
+    <img id="thumbPreview3" src="" alt="">
+
+    <i class="ph ph-image-square" id="thumbIcon3"></i>
+
+    <input
+        type="file"
+        id="thumb3"
+        accept="image/*"
+        hidden
+        onchange="previewThumb(event,3)">
+</div>
+
+            <div class="thumb"
+     onclick="document.getElementById('thumb4').click()">
+
+    <img id="thumbPreview4" src="" alt="">
+
+    <i class="ph ph-image-square" id="thumbIcon4"></i>
+
+    <input
+        type="file"
+        id="thumb4"
+        accept="image/*"
+        hidden
+        onchange="previewThumb(event,4)">
+</div>
+
+        </div>
+
+        <!-- DETALHES ABAIXO -->
+
+        <div class="product-extra">
+
+            <h2>Detalhes do Produto</h2>
+
+            <textarea
+            placeholder="Adicionar descrição do produto."></textarea>
+
+            <div class="info-grid">
+
+                <div class="field">
+                    <label>Gravadora</label>
+                    <input type="text" placeholder="Rhino Records">
+                </div>
+
+                <div class="field">
+                    <label>Número do Modelo</label>
+                    <input type="text" placeholder="0603497816163">
+                </div>
+
+                <div class="field">
+                    <label>Dimensões</label>
+                    <input type="text" placeholder="0,4 x 31,3 x 31,3 cm">
+                </div>
+
+                <div class="field">
+                    <label>Data de Lançamento</label>
+                    <input type="text" placeholder="4 de Fevereiro de 1977">
+                </div>
+
+                <div class="field">
+                    <label>ASIN</label>
+                    <input type="text" placeholder="B0D5JTCRH2">
+                </div>
+
+                <div class="field">
+                    <label>Número de Discos</label>
+                    <input type="number" placeholder="1">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FORMULÁRIO -->
+
+    <div class="details">
+
+        <div class="form-group">
+
+            <label>Nome</label>
+            <input type="text" placeholder="Nome">
+
+            <label>Artista/Banda</label>
+            <input type="text" placeholder="Artista/Banda">
+        </div>
+
+        <div class="price-box">
+
+    <label>Preço</label>
+
+    <input
+        type="number"
+        id="priceInput"
+        step="0.01"
+        min="0"
+        placeholder="0.00">
+
+</div>
+
+        <div class="form-group">
+            <input type="text" placeholder="#Código do Produto">
+        </div>
+
+        <div class="form-group">
+            <textarea
+            placeholder="Adicionar descrição do produto."></textarea>
+        </div>
+
+        <label>Cor</label>
+
+        <div class="colors">
+
+            <div class="color black"></div>
+            <div class="color wine"></div>
+            <div class="color green"></div>
+
+            <div class="add-color">
+                <i class="ph ph-plus"></i>
+            </div>
+
+        </div>
+
+        <button class="buy-btn">
+            Registrar Novo Produto
+        </button>
+
+        <div class="stock">
+            
+        </div>
+
+        <div class="accordion">
+
+            <div class="accordion-item">
+                <span>Formatos</span>
+                <b>+</b>
+            </div>
+
+            <div class="accordion-item">
+                <span>Lista de Faixas</span>
+                <b>+</b>
+            </div>
+
+            <div class="accordion-item">
+                <span>Detalhes do Produto</span>
+                <b>−</b>
+            </div>
+
+            <div class="accordion-item">
+                <span>Relacionados</span>
+                <b>+</b>
+            </div>
+
+        </div>
+
+        <!-- RELACIONADOS -->
+
+        <div class="related-images">
+
+            <div class="related-upload"
+     onclick="document.getElementById('related1').click()">
+
+    <img id="relatedPreview1" src="" alt="">
+
+    <i class="ph ph-image-square" id="relatedIcon1"></i>
+
+    <input
+        type="file"
+        id="related1"
+        accept="image/*"
+        hidden
+        onchange="previewRelated(event,1)">
+</div>
+
+           <div class="related-upload"
+     onclick="document.getElementById('related2').click()">
+
+    <img id="relatedPreview2" src="" alt="">
+
+    <i class="ph ph-image-square" id="relatedIcon2"></i>
+
+    <input
+        type="file"
+        id="related2"
+        accept="image/*"
+        hidden
+        onchange="previewRelated(event,2)">
+</div>
+
+            <div class="related-upload"
+     onclick="document.getElementById('related3').click()">
+
+    <img id="relatedPreview3" src="" alt="">
+
+    <i class="ph ph-image-square" id="relatedIcon3"></i>
+
+    <input
+        type="file"
+        id="related3"
+        accept="image/*"
+        hidden
+        onchange="previewRelated(event,3)">
+</div>
+
+            <div class="related-upload"
+     onclick="document.getElementById('related4').click()">
+
+    <img id="relatedPreview4" src="" alt="">
+
+    <i class="ph ph-image-square" id="relatedIcon4"></i>
+
+    <input
+        type="file"
+        id="related4"
+        accept="image/*"
+        hidden
+        onchange="previewRelated(event,4)">
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    © 2026 Sultans of Music LTDA. Todos os direitos reservados.
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
