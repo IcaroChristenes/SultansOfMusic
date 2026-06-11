@@ -4,7 +4,7 @@ const nextBtn = document.querySelector("#nextBtn");
 const pagesContainer = document.querySelector(".pages");
 
 let currentPage = 0;
-const productsPerPage = 3;
+const productsPerPage = 4;
 let filteredProducts = productsData;
 
 const getTotalPages = () => {

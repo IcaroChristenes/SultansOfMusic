@@ -1,0 +1,273 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+
+.header{
+    width:100%;
+    height:70px;
+    background:#000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 20px;
+
+    border-bottom:1px solid #ffcc00;
+}
+
+.nav-left{
+    display:flex;
+    gap:25px;
+}
+
+.nav-left a{
+    text-decoration:none;
+    color:#ffcc00;
+    font-size:12px;
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-size:40px;
+    font-family:'Princess Sofia',cursive;
+}
+
+.logo span{
+    color:#ffcc00;
+}
+
+.nav-right{
+    display:flex;
+    gap:18px;
+    align-items:center;
+    color:#ffcc00;
+}
+
+.nav-right img{
+    width:24px;
+    height:16px;
+}
+
+.nav-icon{
+    color:#ffcc00;
+    text-decoration:none;
+}
+
+/* BANNER */
+
+.banner{
+    height:220px;
+
+    background:url("../img/banner-artistas.jpg");
+    background-size:cover;
+    background-position:center;
+
+    position:relative;
+}
+
+.banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.banner-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+}
+
+.banner-content h1{
+    color:#ffcc00;
+    font-size:48px;
+    font-weight:700;
+}
+
+.banner-content p{
+    color:white;
+}
+
+/* CONTAINER */
+
+.container{
+    display:flex;
+    gap:30px;
+    padding:40px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:180px;
+}
+
+.sidebar h3{
+    font-size:15px;
+    font-weight:600;
+}
+
+/* GRID */
+
+.artists-grid{
+    flex:1;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+}
+
+/* CARD */
+
+.artist-card{
+    background:white;
+
+    border-radius:4px;
+
+    overflow:hidden;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.artist-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.artist-card img{
+    width:100%;
+    height:430px;
+
+    object-fit:cover;
+}
+
+.artist-info{
+    padding:12px;
+}
+
+.artist-info h4{
+    color:#222;
+    margin-bottom:5px;
+}
+
+.artist-info p{
+    color:#888;
+    font-size:12px;
+    font-style:italic;
+}
+
+/* PAGINAÇÃO */
+
+.pagination{
+    display:flex;
+
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 40px;
+}
+
+.pagination button{
+    width:90px;
+    height:36px;
+
+    border:none;
+
+    border-radius:4px;
+
+    background:#ffcc00;
+
+    cursor:pointer;
+}
+
+.pages{
+    display:flex;
+    gap:8px;
+}
+
+.pages span{
+    width:32px;
+    height:32px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border:1px solid #ddd;
+
+    background:white;
+
+    border-radius:4px;
+}
+
+.active-page{
+    background:#ffcc00 !important;
+    border:none !important;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#000;
+    color:#ffcc00;
+
+    text-align:center;
+
+    padding:25px;
+
+    font-size:13px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .artists-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .artists-grid{
+        grid-template-columns:1fr;
+    }
+
+    .header{
+        flex-direction:column;
+        height:auto;
+
+        padding:20px;
+
+        gap:15px;
+    }
+
+}

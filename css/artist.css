@@ -168,8 +168,10 @@ body{
     flex:1;
 
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns:repeat(auto-fill, 300px);
     gap:35px;
+    align-items:start;
+    justify-content:start;
 }
 
 /* CARD */
@@ -182,9 +184,8 @@ body{
     overflow:hidden;
     text-decoration: none;
     transition:.3s;
+    width:100%;
 }
-
-
 
 .product-card:hover{
     transform:translateY(-5px);
