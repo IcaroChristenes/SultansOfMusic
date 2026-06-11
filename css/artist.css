@@ -178,15 +178,18 @@ body{
     background:white;
     border:1px solid #e5e5e5;
     border-radius:10px;
-
+    color:inherit;
     overflow:hidden;
-
+    text-decoration: none;
     transition:.3s;
 }
+
+
 
 .product-card:hover{
     transform:translateY(-5px);
     box-shadow:0 10px 20px rgba(0,0,0,.08);
+    text-decoration: none;
 }
 
 .product-card img{
@@ -240,7 +243,28 @@ body{
     padding:30px 60px;
 }
 
-.pagination button{
+.pagination a{
+    width: 58px;
+    height: 56px;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    background: #fff;
+    color: #2f3a4a;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    text-decoration: none;
+}
+
+
+
+.pagination .button{
     width:100px;
     height:40px;
 
@@ -253,26 +277,30 @@ body{
     cursor:pointer;
 }
 
+.pagination .button:disabled{
+    width:100px;
+    height:40px;
+
+    border:none;
+    border-radius:6px;
+
+    background:#ffcc0044;
+    font-weight:600;
+
+    pointer-events: none;
+}
+
 .pages{
     display:flex;
     gap:10px;
 }
 
-.pages span{
-    width:36px;
-    height:36px;
-
-    border:1px solid #ddd;
-    border-radius:6px;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
-    background:white;
+.pagination a.active-page{
+    background:#ffcc00 !important;
+    border:none !important;
 }
 
-.active-page{
+.pagination a:hover:not(.active-page){
     background:#ffcc00 !important;
     border:none !important;
 }

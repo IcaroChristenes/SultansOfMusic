@@ -1,0 +1,93 @@
+const productsData = [
+  {
+    id: "pablo-honey",
+    title: "Pablo Honey",
+    artist: "Radiohead",
+    genre: "Alternative Rock, Grunge",
+    year: "1993",
+    category: "vinil",
+    stock: "10 disponiveis",
+    price: "327,09",
+    sku: "#RAD-PABLO-1993",
+    image: "https://cdn.shoplightspeed.com/shops/634895/files/68189166/1600x2048x2/radiohead-pablo-honey.jpg",
+    description: "Album de estreia do Radiohead, com uma sonoridade de rock alternativo e grunge."
+  },
+  {
+    id: "the-bends",
+    title: "The Bends",
+    artist: "Radiohead",
+    genre: "Alternative Rock, Britpop",
+    year: "1995",
+    category: "vinil",
+    stock: "2 disponiveis",
+    price: "315,00",
+    sku: "#RAD-BENDS-1995",
+    image: "https://flyingout.co.nz/cdn/shop/files/radiohead-thebends-blackvinyl-1_1800x1800_a0607002-dde8-4eb2-8e7c-61b80410c1c3.webp?v=1701462475",
+    description: "Um dos discos mais marcantes da fase inicial do Radiohead."
+  },
+  {
+    id: "ok-computer",
+    title: "OK Computer",
+    artist: "Radiohead",
+    genre: "Art Rock, Alternative Rock",
+    year: "1997",
+    category: "vinil",
+    stock: "1 disponivel",
+    price: "484,95",
+    sku: "#RAD-OKC-1997",
+    image: "https://freebirdrecords.com/cdn/shop/files/radiohead-okcomputer-98fb3f63-f403-491f-b9a1-86d12f6f1fc7_1800x_c9d4612b-2111-4ad9-8f0f-5f77c84ad3c7.webp?v=1705135524&width=1800",
+    description: "Classico de art rock e rock alternativo, considerado um dos grandes albuns dos anos 1990."
+  },
+  {
+    id: "kid-a",
+    title: "Kid A",
+    artist: "Radiohead",
+    genre: "Alternative Rock, Post-Rock",
+    year: "2000",
+    category: "vinil",
+    stock: "4 disponiveis",
+    price: "542,83",
+    sku: "#RAD-KIDA-2000",
+    image: "https://freebirdrecords.com/cdn/shop/files/rn-image_picker_lib_temp_bacb0a55-4dbe-43d7-8c08-37a59f17f86b.webp?v=1765370620&width=1080",
+    description: "Disco experimental que mistura rock alternativo, texturas eletronicas e atmosferas densas."
+  },
+  {
+    id: "amnesiac",
+    title: "Amnesiac",
+    artist: "Radiohead",
+    genre: "Alternative Rock, Experimental Rock",
+    year: "2001",
+    category: "vinil",
+    stock: "3 disponiveis",
+    price: "480,08",
+    sku: "#RAD-AMN-2001",
+    image: "https://comebackvinyl.com/cdn/shop/products/9e9ac494cf280a3225406bd75d043e34.jpg?v=1660943517",
+    description: "Album de rock experimental com clima sombrio e arranjos pouco convencionais."
+  },
+  {
+    id: "hail-to-the-thief",
+    title: "Hail To The Thief",
+    artist: "Radiohead",
+    genre: "Alternative Rock, Electronic Rock",
+    year: "2003",
+    category: "vinil",
+    stock: "7 disponiveis",
+    price: "351,36",
+    sku: "#RAD-HTTT-2003",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3T_yahysb3iv-gkeDsd0NuYo18Kiq2MK7w&s",
+    description: "Registro que combina guitarras, rock alternativo e elementos eletronicos."
+  },  
+  {
+    id: "a-moon-shaped-pool",
+    title: "A Moon Shaped Pool",
+    artist: "Radiohead",
+    genre: "Art Rock, Folk, Ambient, Post-Rock",
+    year: "2016",
+    category: "vinil",
+    stock: "5 disponiveis",
+    price: "559,90",
+    sku: "#RAD-AMSP-2016",
+    image: "https://www.unijui.edu.br/images/stories/maio-2016/radiohead-moon-shaped-pool-vinil-jpg1462796159_gr.jpg",
+    description: "Em A Moon Shaped Pool, o Radiohead alterna paranoia política e dor de cotovelo para produzir o álbum mais forte e emocional da carreira."
+  }
+];
